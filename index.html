@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | 개인 포트폴리오</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <span class="logo-text">어제의 나</span>
+        <span class="logo-tagline">Do it</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav" id="mainNav">
+        <ul class="nav-list">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-image-wrapper">
+        <div class="hero-image" role="img" aria-label="우주 천체 배경"></div>
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content container">
+        <p class="hero-label">Peterkang</p>
+        <h1 class="hero-title">Hello,<br>제 작업을 소개합니다.</h1>
+        <p class="hero-desc">디자인과 개발을 연결하는 프로젝트들을 만듭니다.</p>
+        <a href="#projects" class="btn btn-primary">프로젝트 보기</a>
+      </div>
+      <div class="hero-scroll">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <section class="projects" id="projects">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-desc">최근 작업한 프로젝트입니다.</p>
+        <div class="cards">
+          <article class="card">
+            <div class="card-image card-image-1"></div>
+            <div class="card-body">
+              <span class="card-tag">Web</span>
+              <h3 class="card-title">반응형 랜딩 페이지</h3>
+              <p class="card-desc">모바일·태블릿·데스크톱에 최적화된 랜딩 페이지 디자인 및 구현</p>
+              <a href="#" class="card-link">자세히 보기 →</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-image card-image-2"></div>
+            <div class="card-body">
+              <span class="card-tag">UI/UX</span>
+              <h3 class="card-title">대시보드 앱</h3>
+              <p class="card-desc">데이터 시각화와 사용자 경험을 고려한 관리자 대시보드</p>
+              <a href="#" class="card-link">자세히 보기 →</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-image card-image-3"></div>
+            <div class="card-body">
+              <span class="card-tag">Branding</span>
+              <h3 class="card-title">브랜드 리뉴얼</h3>
+              <p class="card-desc">로고, 컬러 시스템, 타이포그래피를 포함한 브랜드 전략</p>
+              <a href="#" class="card-link">자세히 보기 →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <p class="section-desc">프로젝트 문의나 협업 제안을 보내주세요.</p>
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name">이름</label>
+            <input type="text" id="name" name="name" required placeholder="홍길동">
+          </div>
+          <div class="form-group">
+            <label for="email">이메일</label>
+            <input type="email" id="email" name="email" required placeholder="hello@example.com">
+          </div>
+          <div class="form-group">
+            <label for="message">메시지</label>
+            <textarea id="message" name="message" rows="5" required placeholder="메시지를 입력해 주세요."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">보내기</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-text">© 2025 Portfolio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
